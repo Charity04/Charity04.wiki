@@ -38,9 +38,9 @@ You can download my Cv as[PDF on my google drive](https://drive.google.com/file/
 * can create test cases and checklists and know-how and in which situations to use them effectively
 * able to prepare comprehensive bug reports and provide detailed session reports
 
-**API testing**
+**API Testing**
 * know the difference between SOAP and REST APIs
-* gained experience through manual testing of APIs created for Loan, Dispatch, e-learning, and job platform applications.
+* gained experience through manual testing of APIs created for Loan, Dispatch, e-learning, and job platform applications
 * gained experience in automation API using Postman
 * gained experience in pushing automated APIs for CI/CD Deployment from Github to AzureDevops
 
@@ -49,7 +49,7 @@ You can download my Cv as[PDF on my google drive](https://drive.google.com/file/
 * Software Testing
 * Technical Writing Skills
 
-**## Project**
+## Project
 * Bug Report for [Diligent Space Marketplace](https://docs.google.com/document/d/1AVGAlNedWNLcjr6Y1Au7O1QZ8ZM-xHew37YRhVLYWdM/edit)
 
 
