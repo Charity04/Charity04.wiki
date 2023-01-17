@@ -3,7 +3,9 @@
 **About me**
 
 I am a positive-thinking person who possesses two sides of power. On one hand, I am organized, structured, and attentive to detail. And on the other, due to my personality, I love to communicate with people and solve problems.
+
 I'm a Quality Assurance Tester with experience in writing test scripts, debugging, and implementing automation tests to help applications run smoothly.
+
 Over time I have collaborated with the software team in continuous build and deployment processes. 
 
 I excel at learning new software tools and best practices in software quality assurance. 
@@ -29,8 +31,8 @@ You can download my Cv as[PDF on my google drive](https://drive.google.com/file/
 
 ## **Skills**
 **Manual testing**
-* can perform manual functional and usability testing of web applications
-* gained hands-on experience by testing applications created for educational purposes
+* can perform manual functional and usability testing of web and mobile applications
+* gained hands-on experience by testing applications created for fleet tracking, taxpayer, job seeker platform, dispatch, and e-learning purposes
 
 **Test documentation**
 * can create test cases and checklists and know-how and in which situations to use them effectively
@@ -38,7 +40,7 @@ You can download my Cv as[PDF on my google drive](https://drive.google.com/file/
 
 **API testing**
 * know the difference between SOAP and REST APIs
-* gained experience through manual testing of APIs created for Loan, Dispatch, e-learning,  and job platform applications.
+* gained experience through manual testing of APIs created for Loan, Dispatch, e-learning, and job platform applications.
 * gained experience in automation API using Postman
 * gained experience in pushing automated APIs for CI/CD Deployment from Github to AzureDevops
 
