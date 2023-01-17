@@ -15,7 +15,7 @@ I have successfully executed testing methodologies to identify gaps and make rec
 I have 4 years of experience as a Software Tester.
  
 ## CV 
-You can download my Cv as[PDF on my google drive](https://drive.google.com/file/d/1TCEvSxFvH5afdavtyPYseBmGN_E8B60E/view?usp=sharing)
+You can download my Cv as [PDF on my google drive](https://drive.google.com/file/d/1TCEvSxFvH5afdavtyPYseBmGN_E8B60E/view?usp=sharing)
 
 ## Tools 
 * Jira - bug report and tracking
