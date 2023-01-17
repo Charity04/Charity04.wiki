@@ -1,6 +1,6 @@
-**# PORTFOLIO**
+**PORTFOLIO**
 
-**## **About me**
+** **About me**
 
 I am a positive-thinking person who possesses two sides of power. On one hand, I am organized, structured, and attentive to detail. And on the other, due to my personality, I love to communicate with people and solve problems.
 I'm a Quality Assurance Tester with experience in writing test scripts, debugging, and implementing automation tests to help applications run smoothly.
