@@ -20,7 +20,7 @@ You can download my Cv as [PDF on my google drive](https://drive.google.com/file
 ## Tools 
 * Jira - bug report and tracking
 * Trello - project management
-* TestRail - test cases management
+* Katalon- automated testing
 * Slack - for communication within the team
 * Chrome DevTools - for testing and improving bug reports
 * Git - GitHub repository
