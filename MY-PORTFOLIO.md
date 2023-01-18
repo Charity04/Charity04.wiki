@@ -12,7 +12,7 @@ I excel at learning new software tools and best practices in software quality as
 
 I have successfully executed testing methodologies to identify gaps and make recommendations for process improvements.
 
-I have 4 years of experience as a Software Tester.
+I have 3 years of experience as a Software Tester.
  
 ## CV 
 You can download my Cv as [PDF on my google drive](https://drive.google.com/file/d/1TCEvSxFvH5afdavtyPYseBmGN_E8B60E/view?usp=sharing)
