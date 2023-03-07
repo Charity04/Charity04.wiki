@@ -19,6 +19,7 @@ You can download my Cv as [PDF on my google drive](https://drive.google.com/file
 
 ## Tools 
 * Jira - bug report and tracking
+* Clickup - Tasks and Bug reporting and tracking.
 * Trello - project management
 * Katalon- automated testing
 * Slack - for communication within the team
@@ -32,7 +33,7 @@ You can download my Cv as [PDF on my google drive](https://drive.google.com/file
 ## **Skills**
 **Manual testing**
 * can perform manual functional and usability testing of web and mobile applications
-* gained hands-on experience by testing applications created for fleet tracking, taxpayer, job seeker platform, dispatch, and e-learning purposes
+* gained hands-on experience by testing applications created for finances(fintech),fleet tracking, taxpayer, job seeker platform, dispatch, and e-learning purposes
 
 **Test documentation**
 * can create test cases and checklists and know-how and in which situations to use them effectively
